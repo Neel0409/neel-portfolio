@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Neel.dev</title>
+ <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<link rel="icon" type="image/png" href="{% static 'images/favicon.png' %}">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="{% url 'home' %}" class="logo">NEEL<span>.DEV</span></a>
+
+            <ul class="nav-links">
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'about' %}">About</a></li>
+                <li><a href="{% url 'projects' %}">Projects</a></li>
+                <li><a href="{% url 'contact' %}">Contact</a></li>
+            </ul>
+
+            <a href="{% url 'contact' %}" class="nav-btn">Let's Talk</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <p class="hero-tag">GET TO KNOW ME</p>
+
+            <h1>About <span>Me</span></h1>
+
+            <p>
+                I'm Neel Sukhadiya, an aspiring Python and Django developer
+                from Ahmedabad, India. I enjoy learning new technologies
+                and building practical web applications.
+            </p>
+
+            <p>
+                My current focus is on Python, Django, databases and
+                frontend development. I believe in learning by building
+                real-world projects and improving my coding skills every day.
+            </p>
+        </section>
+
+
+<section class="skills-section">
+
+    <p class="hero-tag">WHAT I WORK WITH</p>
+
+    <h2>Technical <span>Skills</span></h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming Fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Django</h3>
+            <p>Backend Web Development</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>HTML5</h3>
+            <p>Web Structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS3</h3>
+            <p>Web Styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Frontend Fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>SQL</h3>
+            <p>Database Fundamentals</p>
+        </div>
+
+    </div>
+
+</section>
+
+    </main>
+
+   
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <a href="{% url 'home' %}" class="logo">
+                NEEL<span>.DEV</span>
+            </a>
+
+            <p>Building Digital Experiences That Matter.</p>
+        </div>
+
+        <div class="footer-socials">
+
+            <a href="https://github.com/Neel0409"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+            <a href="mailto:neelsukhadiya040903@gmail.com">
+                Email ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Neel Sukhadiya. All rights reserved.</p>
+        <p>Designed & Built by Neel.</p>
+    </div>
+
+</footer>
+
+<script src="{% static 'js/script.js' %}"></script>
+</body>
+
+</html>

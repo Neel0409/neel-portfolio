@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Neel.dev</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="icon" type="image/png" href="static/images/favicon.png">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="{% url 'home' %}" class="logo">NEEL<span>.DEV</span></a>
+
+            <ul class="nav-links">
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'about' %}">About</a></li>
+                <li><a href="{% url 'projects' %}">Projects</a></li>
+                <li><a href="{% url 'contact' %}">Contact</a></li>
+            </ul>
+
+            <a href="{% url 'contact' %}" class="nav-btn">Let's Talk</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="projects-section">
+
+            <p class="hero-tag">MY RECENT WORK</p>
+
+            <h1>Featured <span>Projects</span></h1>
+
+            <p class="projects-description">
+                Here are some projects I have been working on
+                while learning and improving my development skills.
+            </p>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-image">V</div>
+                    <div class="project-content">
+                        <span class="project-category">E-COMMERCE</span>
+                        <h2>VESTIQ</h2>
+                        <p>A Django-based e-commerce project with customer and seller features.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>SQLite</span>
+                        </div>
+                        <a href="#" class="project-link">View Project ↗</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">W</div>
+                    <div class="project-content">
+                        <span class="project-category">WEB APPLICATION</span>
+                        <h2>WhatsApp Clone</h2>
+                        <p>A Django-based messaging application UI with authentication and chat features in development.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>HTML</span>
+                        </div>
+                        <a href="#" class="project-link">View Project ↗</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">R</div>
+                    <div class="project-content">
+                        <span class="project-category">SAAS UI</span>
+                        <h2>RESUMIQ</h2>
+                        <p>A modern resume builder frontend concept with resume templates and management screens.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                        <a href="#" class="project-link">View Project ↗</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">E</div>
+                    <div class="project-content">
+                        <span class="project-category">PYTHON PROJECT</span>
+                        <h2>ExpenseGram</h2>
+                        <p>A Flask-based expense tracker project for recording and managing expenses.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQLite</span>
+                        </div>
+                        <a href="#" class="project-link">View Project ↗</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+   
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <a href="{% url 'home' %}" class="logo">
+                NEEL<span>.DEV</span>
+            </a>
+
+            <p>Building Digital Experiences That Matter.</p>
+        </div>
+
+        <div class="footer-socials">
+
+            <a href="https://github.com/Neel0409"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+            <a href="mailto:neelsukhadiya040903@gmail.com">
+                Email ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Neel Sukhadiya. All rights reserved.</p>
+        <p>Designed & Built by Neel.</p>
+    </div>
+
+</footer>
+
+
+    <script src="static/js/script.js"></script>
+
+</body>
+
+</html>

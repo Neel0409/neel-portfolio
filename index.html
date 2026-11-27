@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neel Sukhadiya - Python and Django Developer Portfolio">
+    <title>Neel | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="icon" type="image/png" href="static/images/favicon.png">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav>
+
+            <a href="{% url 'home' %}" class="logo">
+                NEEL<span>.DEV</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="{% url 'home' %}">Home</a></li>
+                <li><a href="{% url 'about' %}">About</a></li>
+                <li><a href="{% url 'projects' %}">Projects</a></li>
+                <li><a href="{% url 'contact' %}">Contact</a></li>
+            </ul>
+
+            <a href="{% url 'contact' %}" class="nav-btn">
+                Let's Talk
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-tag">
+                    <span class="status-dot"></span>
+                    PYTHON DEVELOPER &nbsp; | &nbsp; PORTFOLIO
+                </p>
+
+                <h1>
+                    Building Digital
+                    <span>Experiences</span>
+                    That Matter.
+                </h1>
+
+                <p class="hero-description">
+                    Hi, I'm Neel. I build modern web applications using
+                    Python, Django and frontend technologies.
+                    I love turning ideas into real-world projects.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a href="{% url 'projects' %}" class="primary-btn">
+                        Explore My Work
+                        <span>↗</span>
+                    </a>
+
+                    <a href="{% url 'contact' %}" class="secondary-btn">
+                        Let's Connect
+                    </a>
+
+                    <a href="https://github.com/Neel0409" target="_blank" rel="noopener noreferrer"
+                        class="secondary-btn">
+                        GitHub Profile ↗
+                    </a>
+
+                </div>
+
+
+                <div class="hero-tech">
+                    <span>Python</span>
+                    <span>Django</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE CARD -->
+            <div class="hero-visual">
+
+                <div class="glow-circle"></div>
+
+                <div class="profile-card">
+
+                    <div class="profile-top">
+                        <span>DEVELOPER PROFILE</span>
+                        <span class="profile-dot"></span>
+                    </div>
+
+                    <div class="profile-icon">
+                        N<span>.</span>
+                    </div>
+
+                    <h2>Neel Sukhadiya</h2>
+
+                    <p>Python & Django Developer</p>
+
+                    <div class="profile-line"></div>
+
+                    <div class="profile-info">
+                        <span>LOCATION</span>
+                        <strong>Ahmedabad, India</strong>
+                    </div>
+
+                    <div class="profile-info">
+                        <span>FOCUS</span>
+                        <strong>Backend Development</strong>
+                    </div>
+
+                    <div class="profile-info">
+                        <span>STATUS</span>
+                        <strong class="available">
+                            Open to Opportunities
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <!-- FLOATING BADGES -->
+                <div class="floating-badge badge-one">
+                    <span>⚡</span> Python
+                </div>
+
+                <div class="floating-badge badge-two">
+                    <span>✦</span> Django
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <footer class="main-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="{% url 'home' %}" class="logo">
+                    NEEL<span>.DEV</span>
+                </a>
+
+                <p>Building Digital Experiences That Matter.</p>
+            </div>
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/Neel0409" target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="mailto:neelsukhadiya040903@gmail.com">
+                    Email ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Neel Sukhadiya. All rights reserved.</p>
+            <p>Designed & Built by Neel.</p>
+        </div>
+
+    </footer>
+
+
+
+    <script src="static/js/script.js"></script>
+
+</body>
+
+</html>
