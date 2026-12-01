@@ -1,9 +1,10 @@
+
 from django.shortcuts import render, redirect
 from django.contrib import messages
-from django.core.mail import send_mail
 from django.conf import settings
 from .models import Project
 import logging
+import resend
 
 logger = logging.getLogger(__name__)
 
@@ -33,16 +34,26 @@ def projects(request):
         {'projects': all_projects}
     )
 
+
 def contact(request):
 
     if request.method == 'POST':
 
-        name = request.POST.get('name')
-        email = request.POST.get('email')
-        subject = request.POST.get('subject')
-        message = request.POST.get('message')
+        name = request.POST.get('name', '').strip()
+        email = request.POST.get('email', '').strip()
+        subject = request.POST.get('subject', '').strip()
+        message = request.POST.get('message', '').strip()
+
+        if not all([name, email, subject, message]):
+            messages.error(
+                request,
+                "Please fill in all fields."
+            )
+            return redirect('contact')
 
         full_message = f"""
+New Portfolio Contact Message
+
 Name: {name}
 Email: {email}
 
@@ -51,30 +62,29 @@ Message:
 """
 
         try:
+            resend.api_key = settings.RESEND_API_KEY
 
-            send_mail(
-                subject,
-                full_message,
-                settings.EMAIL_HOST_USER,
-                [settings.EMAIL_HOST_USER],
-                fail_silently=False,
-            )
+            resend.Emails.send({
+                "from": settings.RESEND_FROM_EMAIL,
+                "to": [settings.CONTACT_RECEIVER_EMAIL],
+                "subject": subject,
+                "text": full_message,
+                "reply_to": email,
+            })
 
             messages.success(
                 request,
                 "Your message has been sent successfully! I'll get back to you soon."
             )
 
-            return redirect('contact')
-
         except Exception:
-            logger.exception("Contact form email sending failed")
+            logger.exception("Resend contact email failed")
 
             messages.error(
                 request,
                 "Sorry! Your message could not be sent. Please try again later."
             )
 
-            return redirect('contact')
+        return redirect('contact')
 
     return render(request, 'portfolio/contact.html')
